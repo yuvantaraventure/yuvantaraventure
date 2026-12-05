@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Yuvantara Venture - Build tomorrow through technology">
+<img src="github-profile/assets/header.svg" width="100%" alt="Yuvantara Venture - Build tomorrow through technology">
 
 <br>
 
 <a href="https://yuvantaraventure.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=1D4ED8&center=true&vCenter=true&width=640&lines=Cybersecurity+%7C+AI+%26+Cloud+%7C+IT+Infrastructure;Industrial+Internships+with+Verifiable+Certificates;Build+tomorrow+through+technology" alt="Typing animation: Cybersecurity, AI and Cloud, IT Infrastructure, Industrial Internships">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=1D4ED8&center=true&vCenter=true&width=380&lines=Cybersecurity;AI+%26+Cloud;IT+Infrastructure;Industrial+Internships;Build+tomorrow+through+technology" alt="Typing animation: Cybersecurity, AI and Cloud, IT Infrastructure, Industrial Internships">
 </a>
 
 <br><br>
@@ -30,7 +30,7 @@
 
 ## 🚀 About us
 
-<img src="assets/terminal.svg" width="100%" alt="Yuvantara Venture is a technology company working in cybersecurity, AI and cloud, IT infrastructure and industrial internships">
+<img src="github-profile/assets/terminal.svg" width="100%" alt="Yuvantara Venture is a technology company working in cybersecurity, AI and cloud, IT infrastructure and industrial internships">
 
 **Yuvantara Venture** is a technology company working in cybersecurity, AI and cloud, and IT infrastructure. Alongside our work for businesses, we run industrial internship training for college students, with an offer letter at the start and a verifiable certificate at the end.
 
@@ -46,7 +46,7 @@
 
 ## 💼 What we do
 
-<img src="assets/services.svg" width="100%" alt="Cybersecurity, AI and cloud, IT infrastructure, managed services, internships">
+<img src="github-profile/assets/services.svg" width="100%" alt="Cybersecurity, AI and cloud, IT infrastructure, managed services, internships">
 
 <div align="center">
 
@@ -64,11 +64,11 @@
 
 ## 🎓 Industrial internships
 
-<img src="assets/journey.svg" width="100%" alt="Sign up, pay, get an offer letter, train, receive a verifiable certificate">
+<img src="github-profile/assets/journey.svg" width="100%" alt="Sign up, pay, get an offer letter, train, receive a verifiable certificate">
 
 <br>
 
-<img src="assets/stats.svg" width="100%" alt="20 internship programs, 5 duration options, 3 training modes, verifiable certificates">
+<img src="github-profile/assets/stats.svg" width="100%" alt="20 internship programs, 5 duration options, 3 training modes, verifiable certificates">
 
 <br>
 
@@ -101,7 +101,7 @@
 
 ## 🧰 Technologies we build with
 
-<img src="assets/tech.svg" width="100%" alt="JavaScript, Node.js, Express, Firebase, HTML5, CSS3, Razorpay, Git, GitHub, Render">
+<img src="github-profile/assets/tech.svg" width="100%" alt="JavaScript, Node.js, Express, Firebase, HTML5, CSS3, Razorpay, Git, GitHub, Render">
 
 ```js
 const yuvantara = {
@@ -149,4 +149,4 @@ We partner with colleges so their students get hands-on experience with real pro
 
 <br>
 
-<img src="assets/footer.svg" width="100%" alt="Build tomorrow through technology - yuvantaraventure.com">
+<img src="github-profile/assets/footer.svg" width="100%" alt="Build tomorrow through technology - yuvantaraventure.com">
