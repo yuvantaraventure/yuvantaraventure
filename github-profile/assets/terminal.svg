@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Terminal animation: Yuvantara Venture, a technology company. Build tomorrow through technology.">
+<defs>
+<clipPath id="c0"><rect x="40" y="84" height="40" width="0"><animate attributeName="width" values="0;0;1200;1200;0" keyTimes="0;0.02;0.07;.93;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c1"><rect x="40" y="122" height="40" width="0"><animate attributeName="width" values="0;0;1200;1200;0" keyTimes="0;0.1;0.2;.93;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c2"><rect x="40" y="178" height="40" width="0"><animate attributeName="width" values="0;0;1200;1200;0" keyTimes="0;0.22;0.28;.93;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c3"><rect x="40" y="216" height="40" width="0"><animate attributeName="width" values="0;0;1200;1200;0" keyTimes="0;0.3;0.44;.93;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c4"><rect x="40" y="272" height="40" width="0"><animate attributeName="width" values="0;0;1200;1200;0" keyTimes="0;0.44;0.51;.93;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c5"><rect x="40" y="310" height="40" width="0"><animate attributeName="width" values="0;0;1200;1200;0" keyTimes="0;0.52;0.64;.93;1" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect width="1280" height="400" rx="18" fill="#0b1020" stroke="#1e293b" stroke-width="2"/>
+<path d="M0 18 a18 18 0 0 1 18 -18 H1262 a18 18 0 0 1 18 18 V58 H0 Z" fill="#111a33"/>
+<circle cx="36" cy="30" r="8" fill="#ef4444"/>
+<circle cx="62" cy="30" r="8" fill="#f59e0b"/>
+<circle cx="88" cy="30" r="8" fill="#22c55e"/>
+<text x="640" y="37" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" fill="#64748b">yuvantara@venture: ~</text>
+<g clip-path="url(#c0)"><text x="50" y="112" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" xml:space="preserve"><tspan fill="#22d3ee">$ </tspan><tspan fill="#e2e8f0">whoami</tspan></text></g>
+<g clip-path="url(#c1)"><text x="50" y="150" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" xml:space="preserve"><tspan fill="#ffffff">Yuvantara Venture | a technology company</tspan></text></g>
+<g clip-path="url(#c2)"><text x="50" y="206" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" xml:space="preserve"><tspan fill="#22d3ee">$ </tspan><tspan fill="#e2e8f0">cat focus.txt</tspan></text></g>
+<g clip-path="url(#c3)"><text x="50" y="244" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" xml:space="preserve"><tspan fill="#ffffff">cybersecurity  |  ai &amp; cloud  |  it infrastructure  |  internships</tspan></text></g>
+<g clip-path="url(#c4)"><text x="50" y="300" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" xml:space="preserve"><tspan fill="#22d3ee">$ </tspan><tspan fill="#e2e8f0">./mission --run</tspan></text></g>
+<g clip-path="url(#c5)"><text x="50" y="338" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" xml:space="preserve"><tspan fill="#22d3ee">&gt; </tspan><tspan fill="#34d399">Build tomorrow through technology.</tspan><tspan fill="#22d3ee">&#9608;<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text></g>
+</svg>

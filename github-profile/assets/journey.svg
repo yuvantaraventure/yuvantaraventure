@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="290" viewBox="0 0 1280 290" role="img" aria-label="How internships work: sign up, pay, get an offer letter, train, then receive a verifiable certificate">
+<rect width="1280" height="290" rx="26" fill="#0a1128"/>
+<text x="50" y="52" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="6" fill="#22d3ee">HOW OUR INTERNSHIPS WORK</text>
+<line x1="150" y1="128" x2="1130" y2="128" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="128" x2="1130" y2="128" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 18"><animate attributeName="stroke-dashoffset" from="64" to="0" dur="2s" repeatCount="indefinite"/></line>
+<circle cx="150" cy="128" r="30" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="30;46;30" dur="3s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="150" cy="128" r="30" fill="#0f1b3d" stroke="#22d3ee" stroke-width="3"/>
+<text x="150" y="137" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">1</text>
+<text x="150" y="208" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Sign up</text>
+<text x="150" y="236" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">Create your account</text>
+<circle cx="395" cy="128" r="30" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="30;46;30" dur="3s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="395" cy="128" r="30" fill="#0f1b3d" stroke="#22d3ee" stroke-width="3"/>
+<text x="395" y="137" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">2</text>
+<text x="395" y="208" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Pay</text>
+<text x="395" y="236" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">Secure online payment</text>
+<circle cx="640" cy="128" r="30" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="30;46;30" dur="3s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="128" r="30" fill="#0f1b3d" stroke="#22d3ee" stroke-width="3"/>
+<text x="640" y="137" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">3</text>
+<text x="640" y="208" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Offer letter</text>
+<text x="640" y="236" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">Digital, with QR code</text>
+<circle cx="885" cy="128" r="30" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="30;46;30" dur="3s" begin="1.7999999999999998s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="885" cy="128" r="30" fill="#0f1b3d" stroke="#22d3ee" stroke-width="3"/>
+<text x="885" y="137" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">4</text>
+<text x="885" y="208" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Train</text>
+<text x="885" y="236" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">Work on real projects</text>
+<circle cx="1130" cy="128" r="30" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="30;46;30" dur="3s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="3s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="1130" cy="128" r="30" fill="#0f1b3d" stroke="#22d3ee" stroke-width="3"/>
+<text x="1130" y="137" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">5</text>
+<text x="1130" y="208" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Certificate</text>
+<text x="1130" y="236" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#94a3b8">Verifiable online</text>
+<circle r="9" fill="#fbbf24"><animateMotion dur="7s" repeatCount="indefinite" path="M150 128 H1130"/></circle>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-label="Quick facts: 20 internship programs, 5 duration options, 3 training modes, verifiable certificates">
+<rect width="1280" height="250" rx="26" fill="#0a1128"/>
+<rect x="40" y="30" width="285" height="190" rx="20" fill="#0f1b3d" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="182" cy="92" r="34" fill="none" stroke="#1e3a8a" stroke-width="6"/>
+<circle cx="182" cy="92" r="34" fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-dasharray="214" stroke-dashoffset="214" transform="rotate(-90 182 92)"><animate attributeName="stroke-dashoffset" values="214;40;214" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="182" y="103" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff">20</text>
+<text x="182" y="162" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Internship programs</text>
+<text x="182" y="190" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Tech, business, design and more</text>
+<rect x="345" y="30" width="285" height="190" rx="20" fill="#0f1b3d" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="487" cy="92" r="34" fill="none" stroke="#1e3a8a" stroke-width="6"/>
+<circle cx="487" cy="92" r="34" fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-dasharray="214" stroke-dashoffset="214" transform="rotate(-90 487 92)"><animate attributeName="stroke-dashoffset" values="214;40;214" dur="6s" begin="0.5s" repeatCount="indefinite"/></circle>
+<text x="487" y="103" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff">5</text>
+<text x="487" y="162" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Duration options</text>
+<text x="487" y="190" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">15 days to 6 months</text>
+<rect x="650" y="30" width="285" height="190" rx="20" fill="#0f1b3d" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="792" cy="92" r="34" fill="none" stroke="#1e3a8a" stroke-width="6"/>
+<circle cx="792" cy="92" r="34" fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-dasharray="214" stroke-dashoffset="214" transform="rotate(-90 792 92)"><animate attributeName="stroke-dashoffset" values="214;40;214" dur="6s" begin="1.0s" repeatCount="indefinite"/></circle>
+<text x="792" y="103" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff">3</text>
+<text x="792" y="162" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Training modes</text>
+<text x="792" y="190" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Online, in-office or hybrid</text>
+<rect x="955" y="30" width="285" height="190" rx="20" fill="#0f1b3d" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="1097" cy="92" r="34" fill="none" stroke="#1e3a8a" stroke-width="6"/>
+<circle cx="1097" cy="92" r="34" fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-dasharray="214" stroke-dashoffset="214" transform="rotate(-90 1097 92)"><animate attributeName="stroke-dashoffset" values="214;40;214" dur="6s" begin="1.5s" repeatCount="indefinite"/></circle>
+<text x="1097" y="103" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff">QR</text>
+<text x="1097" y="162" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Verifiable certificates</text>
+<text x="1097" y="190" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Check any certificate online</text>
+</svg>
